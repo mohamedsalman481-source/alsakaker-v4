@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "recorded_lines": [
+    {
+      "hero": "layla",
+      "key": "start",
+      "text": "يلا بينا!",
+      "file": "layla-start.mp3",
+      "bytes": 11808,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+40Hz",
+        "rate": "+6%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layla",
+      "key": "boss",
+      "text": "إيه الوحش العجيب ده؟",
+      "file": "layla-boss.mp3",
+      "bytes": 15552,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+40Hz",
+        "rate": "+6%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layla",
+      "key": "win",
+      "text": "برافو علينا! إحنا قدها!",
+      "file": "layla-win.mp3",
+      "bytes": 23328,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+40Hz",
+        "rate": "+6%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layla",
+      "key": "hurt",
+      "text": "آي! بالراحة يا عم!",
+      "file": "layla-hurt.mp3",
+      "bytes": 20160,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+40Hz",
+        "rate": "+6%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layla",
+      "key": "potion",
+      "text": "هو أنا بقيت إيه كده؟!",
+      "file": "layla-potion.mp3",
+      "bytes": 15120,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+40Hz",
+        "rate": "+6%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layla",
+      "key": "checkpoint",
+      "text": "ناخد نفس، ونكمّل!",
+      "file": "layla-checkpoint.mp3",
+      "bytes": 16992,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+40Hz",
+        "rate": "+6%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layla",
+      "key": "secret",
+      "text": "إيه ده؟ لقينا كنز!",
+      "file": "layla-secret.mp3",
+      "bytes": 21168,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+40Hz",
+        "rate": "+6%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layla",
+      "key": "race",
+      "text": "اربطوا الحزام، يلا بينا!",
+      "file": "layla-race.mp3",
+      "bytes": 19872,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+40Hz",
+        "rate": "+6%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layla",
+      "key": "tank",
+      "text": "يا نهار سكاكر! دي دبابة بجد؟!",
+      "file": "layla-tank.mp3",
+      "bytes": 27936,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+40Hz",
+        "rate": "+6%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layla",
+      "key": "tower",
+      "text": "واحدة واحدة، هنطلع لفوق!",
+      "file": "layla-tower.mp3",
+      "bytes": 21024,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+40Hz",
+        "rate": "+6%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layla",
+      "key": "combo",
+      "text": "يا سلام على الشطارة!",
+      "file": "layla-combo.mp3",
+      "bytes": 14976,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+40Hz",
+        "rate": "+6%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layla",
+      "key": "funny",
+      "text": "أم كلالا ولدت، يلا نروحلها!",
+      "file": "layla-funny.mp3",
+      "bytes": 21168,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+40Hz",
+        "rate": "+6%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layla",
+      "key": "upgrade",
+      "text": "السلاح بقى جامد أوي!",
+      "file": "layla-upgrade.mp3",
+      "bytes": 16848,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+40Hz",
+        "rate": "+6%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layla",
+      "key": "jump",
+      "text": "هوبا!",
+      "file": "layla-jump.mp3",
+      "bytes": 11232,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+40Hz",
+        "rate": "+6%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layla",
+      "key": "swap",
+      "text": "يا ليالي استنّيني!",
+      "file": "layla-swap.mp3",
+      "bytes": 14976,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+40Hz",
+        "rate": "+6%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layali",
+      "key": "start",
+      "text": "يلا بينا!",
+      "file": "layali-start.mp3",
+      "bytes": 12384,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+62Hz",
+        "rate": "+1%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layali",
+      "key": "boss",
+      "text": "إيه الوحش العجيب ده؟",
+      "file": "layali-boss.mp3",
+      "bytes": 16272,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+62Hz",
+        "rate": "+1%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layali",
+      "key": "win",
+      "text": "برافو علينا! إحنا قدها!",
+      "file": "layali-win.mp3",
+      "bytes": 24480,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+62Hz",
+        "rate": "+1%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layali",
+      "key": "hurt",
+      "text": "آي! بالراحة يا عم!",
+      "file": "layali-hurt.mp3",
+      "bytes": 21168,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+62Hz",
+        "rate": "+1%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layali",
+      "key": "potion",
+      "text": "هو أنا بقيت إيه كده؟!",
+      "file": "layali-potion.mp3",
+      "bytes": 15840,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+62Hz",
+        "rate": "+1%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layali",
+      "key": "checkpoint",
+      "text": "ناخد نفس، ونكمّل!",
+      "file": "layali-checkpoint.mp3",
+      "bytes": 17373,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+62Hz",
+        "rate": "+1%"
+      },
+      "processing": "alternate synthetic master pitch +8%, duration preserved"
+    },
+    {
+      "hero": "layali",
+      "key": "secret",
+      "text": "إيه ده؟ لقينا كنز!",
+      "file": "layali-secret.mp3",
+      "bytes": 22320,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+62Hz",
+        "rate": "+1%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layali",
+      "key": "race",
+      "text": "اربطوا الحزام، يلا بينا!",
+      "file": "layali-race.mp3",
+      "bytes": 20880,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+62Hz",
+        "rate": "+1%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layali",
+      "key": "tank",
+      "text": "يا نهار سكاكر! دي دبابة بجد؟!",
+      "file": "layali-tank.mp3",
+      "bytes": 28461,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+62Hz",
+        "rate": "+1%"
+      },
+      "processing": "alternate synthetic master pitch +8%, duration preserved"
+    },
+    {
+      "hero": "layali",
+      "key": "tower",
+      "text": "واحدة واحدة، هنطلع لفوق!",
+      "file": "layali-tower.mp3",
+      "bytes": 21549,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+62Hz",
+        "rate": "+1%"
+      },
+      "processing": "alternate synthetic master pitch +8%, duration preserved"
+    },
+    {
+      "hero": "layali",
+      "key": "combo",
+      "text": "يا سلام على الشطارة!",
+      "file": "layali-combo.mp3",
+      "bytes": 15696,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+62Hz",
+        "rate": "+1%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layali",
+      "key": "funny",
+      "text": "أم كلالا ولدت، يلا نروحلها!",
+      "file": "layali-funny.mp3",
+      "bytes": 22176,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+62Hz",
+        "rate": "+1%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layali",
+      "key": "upgrade",
+      "text": "السلاح بقى جامد أوي!",
+      "file": "layali-upgrade.mp3",
+      "bytes": 17712,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+62Hz",
+        "rate": "+1%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layali",
+      "key": "jump",
+      "text": "هوبا!",
+      "file": "layali-jump.mp3",
+      "bytes": 11232,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+62Hz",
+        "rate": "+1%"
+      },
+      "processing": "direct stock synthetic profile"
+    },
+    {
+      "hero": "layali",
+      "key": "swap",
+      "text": "برافو يا ليلى!",
+      "file": "layali-swap.mp3",
+      "bytes": 12960,
+      "engine": "Microsoft Edge online TTS / ar-EG-SalmaNeural",
+      "profile": {
+        "voice": "ar-EG-SalmaNeural",
+        "pitch": "+62Hz",
+        "rate": "+1%"
+      },
+      "processing": "direct stock synthetic profile"
+    }
+  ],
+  "notice": "Stock synthetic Egyptian voice; not a recording or clone of the real children. Original dialogue, including a user-provided comic phrase. Microsoft service terms govern the voice synthesis; no CC0 claim is made for the stock voice engine."
+}
