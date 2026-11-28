@@ -1,0 +1,29 @@
+السكاكر: معركة حلوان — ليلى وليالي
+
+Music and sound effects
+11 original composed/synthesized music tracks: 8 districts + boss/race/bonus.
+Original layered WebAudio sound effects. No commercial song recording or third-party music samples are included in these new tracks.
+These original music and SFX compositions are dedicated under CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+Full provenance, synthetic voice details and regeneration notes: assets/audio/CREDITS.txt
+
+Synthetic Egyptian dialogue
+30 local MP3 clips, 15 cues × 2 fictional character profiles.
+Stock ar-EG-SalmaNeural; rate/pitch differences, no cloning of the real children.
+Microsoft's voice engine is proprietary; it is not being called open-source or CC0.
+The user-supplied comic line is spoken over an original game atmosphere, not a recording of a known song.
+
+Font
+DejaVu Sans, locally bundled Arabic subset. Original license and notices in assets/FONT-LICENSE.txt.
+
+Art and family
+Original generated game illustrations derived from user-approved character references.
+24-frame heroine atlases for seven looks each; separate enemy/animal motion, equipment and character atlases.
+Locations are artistic interpretations of Helwan, Maadi and 15 May City, not exact maps.
+Family photographs supplied by Mohamed, for his family game. Family photos are not CC0.
+
+Legacy assets retained for compatibility
+The old adventure.mp3 (TinyWorlds / Happy Adventure) and boss.ogg (Ferk / Alex Smith / Cynic Battle Loop) remain in the source tree but are not loaded by this version. Original source pages:
+https://opengameart.org/content/happy-adventure-loop
+https://opengameart.org/content/cynic-battle-loop
+Their reported license is CC0; the new soundtrack is independently generated.

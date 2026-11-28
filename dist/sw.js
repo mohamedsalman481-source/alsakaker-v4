@@ -1,0 +1,5 @@
+const CACHE='alsakaker-v4-20261108';
+const CORE=['./','index.html','style.css?v=4','game2d.js?v=4','platformer.js?v=4','renderer2d.js?v=4','audio.js?v=4','campaign.js','store.js','animation-manifest.js','assets/arabic.woff2','assets/icon.png'];
+self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('alsakaker-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==self.location.origin||(!u.pathname.includes('/assets/')&&!/\.(js|css|html|webmanifest)$/.test(u.pathname)&&u.pathname!=='/'))return;const asset=u.pathname.includes('/assets/');e.respondWith((async()=>{const cache=await caches.open(CACHE),old=await cache.match(e.request);if(asset&&old)return old;try{const res=await fetch(e.request,{cache:asset?'default':'no-store'});if(res.ok&&res.type==='basic')cache.put(e.request,res.clone());return res}catch(err){if(old)return old;throw err}})())});
